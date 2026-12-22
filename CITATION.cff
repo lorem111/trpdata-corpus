@@ -1,7 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this aggregated empirical dataset, please cite it as below."
-title: "TRPData Aggregated Empirical Taxonomy Corpus (v3.0)"
+message: "If you use this aggregated empirical dataset or reference its findings, please cite it as below."
+title: "TRPData: Empirical Discourse Archive of r/TheRedPill Posts with 100+ Upvotes (2013–2026)"
+abstract: "Aggregated computational sociology dataset quantifying 89 parent themes (45 beliefs, 44 methods) and 322 leaf tags extracted from 10,266 qualifying historical r/TheRedPill posts reaching >=100 upvotes (2013–2026). Contains strictly aggregate statistics; no raw post text or usernames are redistributed."
+type: dataset
 version: "3.0.0"
 date-released: "2026-12-22"
-url: "https://trpdata.com"
+authors:
+  - name: "TRPData"
+    website: "https://trpdata.com"
+url: "https://trpdata.com/dataset"
 repository-code: "https://github.com/lorem111/trpdata-corpus"
+keywords:
+  - "computational sociology"
+  - "discourse analysis"
+  - "online communities"
+  - "Reddit"
+  - "r/TheRedPill"
+  - "content analysis"
+  - "longitudinal"
